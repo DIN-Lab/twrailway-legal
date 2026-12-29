@@ -2,8 +2,12 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "twrailway-legal",
   "account_id": "98ec7e381ad618dd159d024dd4efb367",
+  "main": "./src/index.js",
   "compatibility_date": "2026-08-28",
   "assets": {
-    "directory": "./public/"
+    "directory": "./public/",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "auto-trailing-slash"
   }
 }

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="鐵道時刻是 DinLab 推出的台灣鐵路時刻查詢應用程式，提供臺鐵與高鐵時刻、票價、停靠站與即時資訊。">
+  <link rel="canonical" href="https://twrailway.app/">
+  <title>鐵道時刻 · DinLab</title>
+  <style>
+:root { color-scheme: light dark; --bg: #fff; --text: #17202a; --muted: #64748b; --line: #dbe1e8; --accent: #b42318; }
+* { box-sizing: border-box; }
+html { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif; line-height: 1.75; }
+body { margin: 0; background: var(--bg); color: var(--text); }
+a { color: var(--accent); text-underline-offset: .2em; }
+.document { width: min(100% - 40px, 760px); margin: 48px auto 32px; }
+h1 { margin: 0 0 8px; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.2; }
+h2 { margin: 2.4em 0 .7em; padding-top: .4em; border-top: 1px solid var(--line); font-size: 1.35rem; }
+p, li { color: color-mix(in srgb, var(--text) 92%, var(--muted)); }
+ul { padding-left: 1.4em; }
+.lead { font-size: 1.08rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 8px; }
+.actions a { display: inline-block; padding: 10px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; }
+.actions a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+footer { width: min(100% - 40px, 760px); margin: 0 auto 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+@media (max-width: 620px) { .document { width: min(100% - 32px, 760px); margin-top: 32px; } }
+@media (prefers-color-scheme: dark) { :root { --bg: #101317; --text: #edf1f5; --muted: #9aa8b8; --line: #303742; --accent: #ff8a80; } .actions a.primary { color: #101317; } }
+  </style>
+</head>
+<body>
+  <main class="document">
+    <h1>鐵道時刻</h1>
+    <p class="lead">鐵道時刻是 DinLab 推出的台灣鐵路時刻查詢應用程式，可查詢臺鐵與台灣高鐵的列車時刻、票價、停靠站與即時資訊，協助規劃通勤與旅行行程。</p>
+    <p>本網站提供應用程式介紹，以及各平台的隱私權政策與服務條款。列車時刻與票價請以運輸業者官方公告為準。</p>
+    <p class="actions">
+      <a class="primary" href="https://play.google.com/store/apps/details?id=org.dinlab.twrailway">在 Google Play 下載</a>
+    </p>
+    <h2>隱私權政策與服務條款</h2>
+    <ul>
+      <li><a href="/android/privacy/">Android 版隱私權政策</a></li>
+      <li><a href="/android/terms/">Android 版服務條款</a></li>
+      <li><a href="/ios/privacy/">iOS／iPadOS 版隱私權政策</a></li>
+      <li><a href="/ios/terms/">iOS／iPadOS 版服務條款</a></li>
+    </ul>
+  </main>
+  <footer>© 2026 DinLab</footer>
+</body>
+</html>
